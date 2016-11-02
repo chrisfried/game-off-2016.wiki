@@ -21,7 +21,7 @@
     * Copying other tapes
     * Trading tapes
     * Copying a record?
-      * Player can records? Just a few records?
+      * Player can own records? Just a few records?
       * Records are found in the world. At records stores?
     * Copying from the radio?
       * Radio stations have a location with a set range.
