@@ -53,3 +53,10 @@
     * Design avatar
     * Assign traits
     * Artist creates tracks with properties based on traits assigned to the artist
+  * Goals of the game?
+    * Build the biggest and best music library you can? Most tracks, best quality tracks, rare tracks, forgotten tracks, best mixes..
+    * Battle your way to the top of the ladder? Gain fame from victories?
+    * Manage your artist to greatness? 
+    * Host the best parties? Your parties are host to the best mixtapes in town?
+    * Become the taste maker? You find and spread the best tracks? Your make the strongest mixtapes?
+    * Grow your favorite stations? Supplying stations with great records increases their strength? Over proliferating copies of their tracks reduces their strength?
