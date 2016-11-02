@@ -48,3 +48,8 @@
     * Radio stations have a strength based on the quality of their record library
     * Stronger stations have greater range
     * Overplayed tracks lose strength?
+  * Generate actual music to go with each track?
+  * Players can create artists?
+    * Design avatar
+    * Assign traits
+    * Artist creates tracks with properties based on traits assigned to the artist
