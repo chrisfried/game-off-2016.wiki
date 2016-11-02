@@ -1,4 +1,4 @@
-1. A location-based AR game (a Pokémon Go knockoff) about creating mixtapes.
+1. **A location-based AR game (a Pokémon Go knockoff) about creating mixtapes.**
   * Instead of catching Pokémon in Pokéballs, you collect tracks on tapes.
   * Tracks can be copied, but their strength is degraded with each transfer to a new tape.
   * The strength of a mixtape is determined by:
