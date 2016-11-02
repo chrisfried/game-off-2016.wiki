@@ -44,3 +44,7 @@
   * Pokestops = Record stores?
     * Spins drop tapes of varying quality.
     * Rarely drop records
+  * Records can be sold to radio stations
+    * Radio stations have a strength based on the quality of their record library
+    * Stronger stations have greater range
+    * Overplayed tracks lose strength?
